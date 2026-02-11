@@ -15,9 +15,9 @@ source=Notarized Developer ID
 
 - Download the public key from the IBM web site depending on your CLI release:
 
-   - For the latest IBM Cloud CLI download [this file](https://ibmcloud-cli-installer-public-keys.s3.us.cloud-object-storage.appdomain.cloud/ibmcloud-cli.pub)
+   - For the latest IBM Cloud CLI download [this file](https://ibm-cloud-cli-installer-public-keys-dn.s3.us.cloud-object-storage.appdomain.cloud/ibmcloud-cli.pub)
 
-   - For IBM Cloud CLI release 2.15 or older, download [this file](https://ibmcloud-cli-installer-public-keys.s3.us.cloud-object-storage.appdomain.cloud/ibmcloud-cli-to-rel2.15.pub)
+   - For IBM Cloud CLI release 2.15 or older, download [this file](https://ibm-cloud-cli-installer-public-keys-dn.s3.us.cloud-object-storage.appdomain.cloud/ibmcloud-cli-to-rel2.15.pub)
 
 
 - Make sure you have `openssl` installed
